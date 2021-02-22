@@ -19,3 +19,4 @@ This is not necessarily a blocker at this point, as we still have some time plan
 ### Additional:
 - [Gannt Chart was added](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/gantt_chart_snapshot_1.pdf)
 - [Readme was added](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/README.md)
+- [Update System Design Document to include additional interaction diagrams](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/system_design_document_v2.pdf)
