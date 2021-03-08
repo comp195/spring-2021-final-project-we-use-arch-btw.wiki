@@ -18,5 +18,5 @@ Additionally, we looked into some Open Source software that uses Glade and Pytho
 This is not necessarily a blocker at this point, as we still have some time planned to focus on research this week, but we intentionally planned to work on the GUI later in the project, so we had more time to research.
 ### Additional:
 - [Gannt Chart was added](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/gantt_chart_snapshot_1.pdf)
-- [Readme was added](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/README.md)
-- [Update System Design Document to include additional interaction diagrams](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/system_design_document_v2.pdf)
+- [Readme was added](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/Documentation/README.md)
+- [Update System Design Document to include additional interaction diagrams](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/Documentation/system_design_document_v2.pdf)
