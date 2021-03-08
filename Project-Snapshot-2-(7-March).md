@@ -17,7 +17,9 @@ Additionally, we may begin to start in on our Edit Screen beginning right before
 - Edit Screen Skeleton (3/19 - 3/26)
 ### Challenges:
 The main challenges we faced this week was about starting coding.  We took a while to get things down in writing and did not really consider this when making our project plan Gantt Chart.  Probably would've pushed things back another few days to get that up and running during/after our GUI research phase.
+
 We are still a little spooked for the GUI phases to come, but hope things well (we suspect they'll be a little bumpy at first though).
+
 Nothing is blocking at this stage, just things to be cautious about moving forward.
 ### Additional:
 - [Gantt Chart was updated to include class assignments and deadlines](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/Documentation/gantt_chart_snapshot_2.pdf)
