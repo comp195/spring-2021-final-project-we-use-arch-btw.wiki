@@ -5,7 +5,7 @@
 - Add import dialogs for selecting a folder or a file
 
 ### Behind Schedule:
-Nothing.  Thankfully we were able to catch up from being a little behind schedule and get everything done we wanted to (and more!).
+Nothing.  Thankfully, we were able to catch up from being a little behind schedule and get everything done we wanted to (and more!).
 
 ### Challenges (looking back):
 Rounding out the project, our main challenges came from using GTK.  It was a very steep learning curve, especially at the start.  Despite how much time we planned to learn and take our time making the various UI elements, it was still a difficult thing to do.  Near the end (basically since the last snapshot at this beginning of April) we became more familiar through practice and were able to hook things up nicely.  This came with new features and improvements to the front end.
