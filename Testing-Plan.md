@@ -6,6 +6,7 @@ The following criteria were evaluated:
 
 ## Test Environment
 
+Two test environments were used. The first of which was an Ubuntu 21.04 (hirsute hippo) virtual machine running the GNOME desktop environment. The second test environment that was used is an Arch Linux (rolling) physical machine running dwm (dynamic window manager). All behavior was verified across both of these environments and any discrepancies in behavior was rectified.
 
 ## Adding Individual Movies
 
