@@ -16,5 +16,5 @@ Once these GTK UI issues were handled, we had a fairly easy time hooking up the 
 - Our code has all been checked into the git repository.
 - Our [README](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw#readme) has been updated with how to run the project.
 - Individually, Alex and Austin have completed peer evaluations which were turned in with our individual Canvas submissions for _Final Project Implementation_.
-- We have created a [separate wiki page to cover our testing]().
+- We have created a [separate wiki page to cover our testing](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/wiki/Testing-Plan).
 - Our [System Design Document](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/Documentation/system_design_document_vFinal.pdf) and our [Project Plan Gantt Chart](https://github.com/comp195/spring-2021-final-project-we-use-arch-btw/blob/main/Documentation/gantt_chart_vFinal.pdf) have been updated to reflect our final project and the timeline taken to complete our project.
